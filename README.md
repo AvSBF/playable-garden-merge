@@ -4,6 +4,8 @@
 
 [Play the live demo](https://avsbf.github.io/playable-garden-merge/) · [Watch gameplay video](demo/garden-merge-gameplay.mp4)
 
+[<img src="demo/garden-merge-gameplay.gif" width="270" alt="Garden Merge gameplay preview: three merges, sunlight swipe, garden cascade and End Card">](demo/garden-merge-gameplay.mp4)
+
 ## Brief
 
 The exercise: create a portrait playable ad for a fictional merge-puzzle soft launch.
