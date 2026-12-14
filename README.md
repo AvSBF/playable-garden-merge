@@ -4,8 +4,6 @@
 
 [Play the live demo](https://avsbf.github.io/playable-garden-merge/)
 
-<img src="art/endcard.png" width="260" alt="Garden Merge end card">
-
 ## Brief
 
 The exercise: create a portrait playable ad for a fictional merge-puzzle soft launch.
