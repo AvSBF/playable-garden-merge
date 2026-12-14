@@ -2,7 +2,7 @@
 
 > **Self-initiated portfolio demo.** This project is based on a fictional practice brief for Mosslight Games. It is not paid client work.
 
-[Play the live demo](https://avsbf.github.io/playable-garden-merge/)
+[Play the live demo](https://avsbf.github.io/playable-garden-merge/) · [Watch gameplay video](demo/garden-merge-gameplay.mp4)
 
 ## Brief
 
